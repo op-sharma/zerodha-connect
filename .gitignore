@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+build/
+*.apk
+*.aab
+*.jks
+*.p8
+*.p12
+*.key
+assets/*.png
+imperial-helpers-mobile-app.zip
